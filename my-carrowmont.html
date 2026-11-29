@@ -34,7 +34,7 @@ window.addEventListener('beforeinstallprompt', function(event){
   event.preventDefault(); window.__cmPwaEarlyInstallPrompt = event;
 });</script>
   <link rel="stylesheet" href="/carrowmont.css?v=20261119-startup-nav-perf1">
-  <link rel="stylesheet" href="/assets/dashboard/my-carrowmont.css?v=20261122-fre12b6&amp;b=20261127-mycm-attention1">
+  <link rel="stylesheet" href="/assets/dashboard/my-carrowmont.css?v=20261130-uxstabilize1">
   <link rel="stylesheet" href="/assets/connected/connected-data.css?v=20261123-fre13a">
 </head>
 <body data-cm-page="my-carrowmont">
@@ -120,17 +120,36 @@ window.addEventListener('beforeinstallprompt', function(event){
       </section>
 
       <div class="mycm-dashboard-shell" id="mycmDashboardShell" hidden>
+        <nav class="mycm-mobile-quick" aria-label="My Carrowmont quick access">
+          <a href="#mycmSavedPlansSection">Saved plans</a><a href="#mycmFinancialPlan">Plan summary</a><a href="#mycmProgressSection">Progress</a><a href="#mycmVisualOverview">Charts</a><a href="#mycmManageMoney">Saved details</a>
+        </nav>
+
+        <section class="mycm-saved-plans" id="mycmSavedPlansSection" hidden>
+          <div class="mycm-saved-plans-head"><div><span class="mycm-kicker">Saved plans</span><h2>Plans you chose to keep</h2><p>Reopen a saved plan when you want to review or update it. Your saved plan stays separate from unsaved what-if calculations.</p></div></div>
+          <div class="mycm-saved-plans-list" id="mycmSavedPlansList"></div>
+        </section>
+
         <section class="mycm-financial-plan" id="mycmFinancialPlan" aria-label="Your Financial Plan" hidden></section>
+
+        <section class="mycm-progress" id="mycmProgressSection" hidden>
+          <div class="mycm-progress-section-head">
+            <div><span class="mycm-kicker">Your progress</span><h2>See what changed in your saved plans</h2><p>Progress uses plans you chose to keep and stays separate from unsaved what-if calculations.</p></div>
+            <div class="mycm-progress-status-panel"><strong class="mycm-progress-summary" id="mycmProgressSummary">Your saved plans are ready to review.</strong><div id="mycmProgressTargets" class="mycm-progress-targets" aria-label="Saved plans needing attention or review" hidden></div></div>
+          </div>
+          <div class="mycm-progress-list" id="mycmProgressList"></div>
+        </section>
+
         <section class="mycm-visual-overview" id="mycmVisualOverview" aria-labelledby="mycmVisualOverviewTitle">
           <div class="mycm-visual-head"><div><span class="mycm-kicker">Your money at a glance</span><h2 id="mycmVisualOverviewTitle">See the shape of your money in seconds</h2><p>These visuals use only the planning values you chose to save. Colour shows progress only when you have a real target.</p></div></div>
           <div class="mycm-visual-grid" id="mycmVisualGrid" aria-live="polite"></div>
         </section>
-        <section class="mycm-connected-data" id="mycmConnectedData" aria-labelledby="mycmConnectedDataTitle" hidden></section>
-        <nav class="mycm-mobile-quick" aria-label="My Carrowmont quick access">
-          <a href="#mycmFinancialPlan">Plan summary</a><a href="#mycmCashFlowCard">Monthly money</a><a href="#mycmEmergencyCard">Emergency savings</a><a href="#mycmDebtCard">Debt &amp; loans</a><a href="#mycmSavedPlansSection">Saved plans</a>
-        </nav>
 
-        <div class="mycm-toolbar">
+        <section class="mycm-connected-data" id="mycmConnectedData" aria-labelledby="mycmConnectedDataTitle" hidden></section>
+
+        <details class="mycm-money-details" id="mycmManageMoney">
+          <summary><span><strong>Manage your monthly money, emergency savings and debts</strong><small>Add or update values whenever you are ready. No estimates are shown as complete without enough inputs.</small></span></summary>
+          <div class="mycm-money-details-body">
+            <div class="mycm-toolbar">
           <div><strong class="mycm-toolbar-title">Your saved details</strong><small>Update only the section you need. My Carrowmont keeps the rest of your saved details unchanged.</small></div>
         </div>
         <div class="mycm-banner" id="mycmBanner" role="status" aria-live="polite" hidden></div>
@@ -140,6 +159,18 @@ window.addEventListener('beforeinstallprompt', function(event){
           <article class="mycm-card" id="mycmEmergencyCard"></article>
           <article class="mycm-card" id="mycmDebtCard"></article>
         </div>
+          </div>
+        </details>
+
+        <section class="mycm-decisions" aria-labelledby="mycmDecisionsTitle">
+          <div class="mycm-decisions-head"><span class="mycm-kicker">Decisions</span><h2 id="mycmDecisionsTitle">Use your numbers for the next decision</h2><p>These guided comparisons do not change your saved details unless you choose to save something later.</p></div>
+          <a class="mycm-decision-card" href="/ask-carrowmont.html?decision=debt-vs-savings"><strong>Pay debt or invest?</strong><span>Compare using the same extra monthly money to repay debt faster or invest it. Investment returns are assumptions, not guarantees.</span><b>Compare the two paths →</b></a>
+        </section>
+
+        <section class="mycm-add-planning" id="mycmAddPlanning" aria-labelledby="mycmAddPlanningTitle">
+          <div class="mycm-add-planning-head"><div><span class="mycm-kicker">Add to My Carrowmont</span><h2 id="mycmAddPlanningTitle">Build out your planning picture</h2><p>Open a planner, explore your numbers and save the plan only when you choose. Areas you have already saved are kept out of this list.</p></div><a class="mycm-link" href="/tools.html">All tools →</a></div>
+          <div class="mycm-add-grid" id="mycmAddPlanningGrid"></div>
+        </section>
 
         <details class="mycm-plan-model">
           <summary>
@@ -176,29 +207,6 @@ window.addEventListener('beforeinstallprompt', function(event){
           </div>
           <p class="mycm-trust-boundary"><strong>Privacy boundary:</strong> only plans you deliberately save or update become My Carrowmont account data. Export, Delete and Sign out remain available under Account &amp; data.</p>
         </details>
-
-        <section class="mycm-saved-plans" id="mycmSavedPlansSection" hidden>
-          <div class="mycm-saved-plans-head"><div><span class="mycm-kicker">Saved plans</span><h2>Plans you chose to keep</h2><p>Reopen a saved plan when you want to review or update it. Your saved plan stays separate from unsaved what-if calculations.</p></div></div>
-          <div class="mycm-saved-plans-list" id="mycmSavedPlansList"></div>
-        </section>
-
-        <section class="mycm-add-planning" id="mycmAddPlanning" aria-labelledby="mycmAddPlanningTitle">
-          <div class="mycm-add-planning-head"><div><span class="mycm-kicker">Add to My Carrowmont</span><h2 id="mycmAddPlanningTitle">Build out your planning picture</h2><p>Open a planner, explore your numbers and save the plan only when you choose. Areas you have already saved are kept out of this list.</p></div><a class="mycm-link" href="/tools.html">All tools →</a></div>
-          <div class="mycm-add-grid" id="mycmAddPlanningGrid"></div>
-        </section>
-
-        <section class="mycm-decisions" aria-labelledby="mycmDecisionsTitle">
-          <div class="mycm-decisions-head"><span class="mycm-kicker">Decisions</span><h2 id="mycmDecisionsTitle">Use your numbers for the next decision</h2><p>These guided comparisons do not change your saved details unless you choose to save something later.</p></div>
-          <a class="mycm-decision-card" href="/ask-carrowmont.html?decision=debt-vs-savings"><strong>Pay debt or invest?</strong><span>Compare using the same extra monthly money to repay debt faster or invest it. Investment returns are assumptions, not guarantees.</span><b>Compare the two paths →</b></a>
-        </section>
-
-        <section class="mycm-progress" id="mycmProgressSection" hidden>
-          <div class="mycm-progress-section-head">
-            <div><span class="mycm-kicker">Your progress</span><h2>See what changed in your saved plans</h2><p>Progress uses plans you chose to keep and stays separate from unsaved what-if calculations.</p></div>
-            <div class="mycm-progress-status-panel"><strong class="mycm-progress-summary" id="mycmProgressSummary">Your saved plans are ready to review.</strong><div id="mycmProgressTargets" class="mycm-progress-targets" aria-label="Saved plans needing attention or review" hidden></div></div>
-          </div>
-          <div class="mycm-progress-list" id="mycmProgressList"></div>
-        </section>
 
         <details class="mycm-knows" id="mycmKnows">
           <summary><strong>Review all saved details</strong><span>Advanced view for values brought in from compatible Carrowmont planners.</span></summary>
@@ -239,14 +247,14 @@ window.addEventListener('beforeinstallprompt', function(event){
 <script defer src="/assets/account/carrowmont-account.js?v=20261115-fre8k"></script>
 <script defer src="/assets/account/carrowmont-progress.js?v=20261113-fre8d"></script>
 <script defer src="/assets/report/carrowmont-pdf-export.js?v=20261116-fre9b"></script>
-<script defer src="/assets/account/carrowmont-financial-plan.js?v=20261122-fre12b6&amp;b=20261127-mycm-attention1"></script>
-<script defer src="/assets/account/carrowmont-plan-report.js?v=20261116-fre9b"></script>
+<script defer src="/assets/account/carrowmont-financial-plan.js?v=20261130-uxstabilize1"></script>
+<script defer src="/assets/account/carrowmont-plan-report.js?v=20261130-uxstabilize1"></script>
 <script defer src="/assets/dashboard/my-carrowmont.js?v=20261116-fre9b"></script>
 <script defer src="/assets/connected/connected-data-config.js?v=20261123-fre13a"></script>
 <script defer src="/assets/connected/connected-data-core.js?v=20261123-fre13a"></script>
 <script defer src="/assets/connected/connected-data-sandbox.js?v=20261123-fre13a"></script>
 <script defer src="/assets/connected/connected-data-ui.js?v=20261123-fre13a"></script>
-<script defer src="/assets/account/my-carrowmont-account.js?v=20261116-fre9b&amp;b=20261127-mycm-attention1"></script>
+<script defer src="/assets/account/my-carrowmont-account.js?v=20261130-uxstabilize1"></script>
 <script>(function(){
   var root = document.documentElement;
   // Desktop starts showing the actual page immediately, with only a tiny non-blocking brand fade.

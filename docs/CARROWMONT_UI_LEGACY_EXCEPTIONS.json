@@ -85,11 +85,6 @@
     },
     {
       "repository": "mortgage-payoff-calculator",
-      "path": "index.html",
-      "reason": "Legacy tool-specific top navigation; migrate to canonical global shell when this page is modified."
-    },
-    {
-      "repository": "mortgage-payoff-calculator",
       "path": "prepayment-vs-investing.html",
       "reason": "Legacy tool-specific top navigation; migrate to canonical global shell when this page is modified."
     },

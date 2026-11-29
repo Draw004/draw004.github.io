@@ -123,7 +123,16 @@
       }
     }
   }
-  function planRoute(row){const path=row?.scenario?.toolPath;return typeof path==='string'&&path.startsWith('/')?path:'/my-carrowmont.html';}
+  function planRoute(row){
+    const path=row?.scenario?.toolPath;
+    if(typeof path!=='string'||!/^\/(?!\/)/.test(path))return '/my-carrowmont.html';
+    try{
+      const url=new URL(path,location.origin);
+      if(url.origin!==location.origin)return '/my-carrowmont.html';
+      url.searchParams.set('from','my-carrowmont');
+      return url.pathname+url.search+url.hash;
+    }catch(_){return '/my-carrowmont.html';}
+  }
   async function renderSavedPlans(){
     if(!savedPlansSection||!savedPlansList||!currentUser){if(savedPlansSection)savedPlansSection.hidden=true;return;}
     const rows=await Account.listScenarios();
