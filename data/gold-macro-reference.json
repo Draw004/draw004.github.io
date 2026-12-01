@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "gold-macro-stress-v1.0",
-  "snapshotDate": "2026-11-23",
-  "generatedAt": "2026-11-24T01:48:36.554Z",
+  "snapshotDate": "2026-11-30",
+  "generatedAt": "2026-12-01T04:51:43.410Z",
   "status": "validated-reference-snapshot",
   "drivers": {
     "realYields": {
-      "value": 2.842,
+      "value": 2.776,
       "unit": "% 10Y real yield, 5-business-day average",
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "source": "U.S. Department of the Treasury — Daily Treasury Par Real Yield Curve Rates",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
-      "fiveYearPercentile": 98.7,
-      "trend13WeekPp": 0.464,
+      "fiveYearPercentile": 98,
+      "trend13WeekPp": 0.404,
       "referenceScore": -2
     },
     "dollar": {
-      "value": 123.1464,
+      "value": 123.9459,
       "unit": "Broad Dollar Index, 5-business-day average",
-      "asOf": "2026-11-20",
+      "asOf": "2026-11-27",
       "source": "Federal Reserve H.10 — Nominal Broad U.S. Dollar Index",
       "sourceUrl": "https://www.federalreserve.gov/releases/h10/summary/",
-      "fiveYearPercentile": 79.6,
-      "trend13WeekPct": 3.93,
+      "fiveYearPercentile": 84.8,
+      "trend13WeekPct": 4.67,
       "referenceScore": -2
     },
     "inflation": {
@@ -64,17 +64,17 @@
       "rationale": "The reviewed CBO baseline shows debt held by the public and net interest at historically elevated levels with a rising longer-run path; this is classified as very elevated fiscal stress, not as a default prediction."
     },
     "stress": {
-      "gprFourWeekAverage": 145.03,
+      "gprFourWeekAverage": 140.52,
       "gprUnit": "index, approximately 4-week/30-day average",
-      "gprPercentile": 63.6,
-      "gprAsOf": "2026-11-23",
+      "gprPercentile": 56.7,
+      "gprAsOf": "2026-11-30",
       "gprSource": "Caldara-Iacoviello Geopolitical Risk Index — Recent Daily GPR",
       "gprSourceUrl": "https://www.matteoiacoviello.com/gpr.htm",
       "gprPreliminary": true,
-      "ofrFourWeekAverage": -1.608,
+      "ofrFourWeekAverage": -1.4,
       "ofrUnit": "OFR FSI, approximately 4-week average",
-      "ofrPercentile": 45.1,
-      "ofrAsOf": "2026-11-19",
+      "ofrPercentile": 51.3,
+      "ofrAsOf": "2026-11-26",
       "ofrSource": "Office of Financial Research — Financial Stress Index",
       "ofrSourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
       "referenceScore": 0
