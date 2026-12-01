@@ -7,7 +7,7 @@
   'use strict';
 
   const VERSION='carrowmont-account-v1.0';
-  const SDK_SRC='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
+  const SDK_SRC='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0';
   const PENDING_GUEST_KEY='carrowmont_pending_cloud_profile_v1';
   const PENDING_PLAN_KEY='carrowmont_pending_saved_plan_v1';
   const OPEN_PLAN_KEY='carrowmont_open_saved_plan_v1';
