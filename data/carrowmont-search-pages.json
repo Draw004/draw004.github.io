@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-11-25",
+  "reviewed_at": "2026-12-02",
   "entries": [
     {
       "url": "/",
@@ -886,6 +886,39 @@
       ]
     },
     {
+      "url": "/emergency-fund-vs-paying-off-debt.html",
+      "title": "Emergency Fund vs Paying Off Debt: What Comes First?",
+      "description": "Compare emergency savings with debt repayment using cash-shock risk, interest cost, debt type, liquidity and a practical starter-buffer framework.",
+      "type": "guide",
+      "category": "Financial Planning",
+      "keywords": [
+        "emergency fund vs debt",
+        "pay debt or save",
+        "emergency savings",
+        "debt repayment priority",
+        "starter emergency fund",
+        "cash buffer",
+        "high interest debt"
+      ],
+      "aliases": [
+        "should i save or pay off debt first",
+        "emergency fund or debt first",
+        "pay debt vs build emergency fund",
+        "debt versus savings"
+      ],
+      "priority": 88,
+      "topics": [
+        "financial-planning",
+        "emergency-savings",
+        "debt"
+      ],
+      "intents": [
+        "compare",
+        "plan",
+        "start"
+      ]
+    },
+    {
       "url": "/emergency-savings.html",
       "title": "Emergency Savings and Liquidity",
       "description": "Learn why emergency savings should be stable and accessible, how layered liquidity works, when to use it and how to rebuild it.",
@@ -1215,6 +1248,40 @@
         "afford",
         "calculate",
         "plan"
+      ]
+    },
+    {
+      "url": "/home-buying-upfront-costs.html",
+      "title": "Home Buying Upfront Costs Beyond the Deposit",
+      "description": "Plan for a home purchase beyond the deposit by separating closing or registration costs, lender fees, inspections, moving, repairs, reserves and ongoing ownership costs.",
+      "type": "guide",
+      "category": "Home & Mortgage",
+      "keywords": [
+        "home buying costs",
+        "closing costs",
+        "stamp duty",
+        "registration fees",
+        "home deposit",
+        "down payment",
+        "mortgage fees",
+        "buying a house costs",
+        "cash to buy home"
+      ],
+      "aliases": [
+        "how much cash do i need to buy a home",
+        "costs beyond down payment",
+        "costs beyond deposit",
+        "home purchase fees"
+      ],
+      "priority": 86,
+      "topics": [
+        "home-mortgage",
+        "saving-goals"
+      ],
+      "intents": [
+        "plan",
+        "explain",
+        "afford"
       ]
     },
     {
@@ -1632,6 +1699,37 @@
       ]
     },
     {
+      "url": "/investment-fees-and-expense-ratios.html",
+      "title": "Investment Fees and Expense Ratios Explained",
+      "description": "Understand transaction fees, ongoing fund costs, expense ratios and advisory charges, and see how small annual costs can compound into a large long-term return gap.",
+      "type": "guide",
+      "category": "Investing",
+      "keywords": [
+        "investment fees",
+        "expense ratio",
+        "fund fees",
+        "ETF fees",
+        "mutual fund fees",
+        "advisory fees",
+        "platform fees",
+        "investment costs"
+      ],
+      "aliases": [
+        "what is expense ratio",
+        "how fees affect returns",
+        "investment charges",
+        "fund expense ratio"
+      ],
+      "priority": 85,
+      "topics": [
+        "investing"
+      ],
+      "intents": [
+        "explain",
+        "compare"
+      ]
+    },
+    {
       "url": "/investment-time-to-target.html",
       "title": "How Long to Reach an Investment Target",
       "description": "See how target size, current savings, monthly contributions and return assumptions change the modeled time to an investment goal.",
@@ -1836,6 +1934,39 @@
         "market chain reaction"
       ],
       "priority": 90
+    },
+    {
+      "url": "/market-timing-vs-staying-invested.html",
+      "title": "Market Timing vs Staying Invested",
+      "description": "Understand the difference between changing a plan because your goals changed and trying to predict short-term market moves, including cash needs, volatility and regular investing.",
+      "type": "guide",
+      "category": "Investing",
+      "keywords": [
+        "market timing",
+        "stay invested",
+        "market fall",
+        "market volatility",
+        "time in market",
+        "dollar cost averaging",
+        "invest during market crash",
+        "selling in a downturn"
+      ],
+      "aliases": [
+        "should i sell when market falls",
+        "should i stop investing during market crash",
+        "timing the market",
+        "stay invested during volatility"
+      ],
+      "priority": 84,
+      "topics": [
+        "investing",
+        "recurring-investing"
+      ],
+      "intents": [
+        "explain",
+        "compare",
+        "timing"
+      ]
     },
     {
       "url": "/methodology.html",
@@ -2386,6 +2517,35 @@
       ]
     },
     {
+      "url": "/portfolio-rebalancing-explained.html",
+      "title": "Portfolio Rebalancing Explained",
+      "description": "Learn why investment portfolios drift, how rebalancing restores a target allocation, and how calendar, threshold, contribution and tax considerations change the decision.",
+      "type": "guide",
+      "category": "Investing",
+      "keywords": [
+        "portfolio rebalancing",
+        "rebalance portfolio",
+        "asset allocation drift",
+        "calendar rebalancing",
+        "threshold rebalancing",
+        "portfolio maintenance"
+      ],
+      "aliases": [
+        "when should i rebalance",
+        "how to rebalance investments",
+        "rebalancing investments",
+        "portfolio drift"
+      ],
+      "priority": 83,
+      "topics": [
+        "investing"
+      ],
+      "intents": [
+        "explain",
+        "plan"
+      ]
+    },
+    {
       "url": "/privacy.html",
       "title": "Privacy Policy",
       "description": "Learn how Carrowmont handles calculator information, local browser storage, country and currency preferences, email communications and future services.",
@@ -2813,6 +2973,37 @@
         "retirement savings benchmark by age"
       ],
       "priority": 65
+    },
+    {
+      "url": "/risk-tolerance-vs-risk-capacity.html",
+      "title": "Risk Tolerance vs Risk Capacity",
+      "description": "Separate how much investment risk you feel comfortable taking from how much loss your finances can absorb, then connect both to time horizon and goals.",
+      "type": "guide",
+      "category": "Investing",
+      "keywords": [
+        "risk tolerance",
+        "risk capacity",
+        "capacity for loss",
+        "investment risk profile",
+        "time horizon",
+        "ability to take risk",
+        "willingness to take risk"
+      ],
+      "aliases": [
+        "risk tolerance vs capacity",
+        "how much investment risk can i take",
+        "capacity for loss",
+        "investment risk appetite"
+      ],
+      "priority": 84,
+      "topics": [
+        "investing",
+        "financial-planning"
+      ],
+      "intents": [
+        "explain",
+        "plan"
+      ]
     },
     {
       "url": "/savings-goal-planning.html",
@@ -3505,6 +3696,106 @@
       "priority": 65
     },
     {
+      "url": "/why-does-us-dollar-rise-or-fall.html",
+      "title": "Why Does the U.S. Dollar Rise or Fall?",
+      "description": "Understand why the U.S. dollar strengthens or weakens, from interest-rate expectations and global demand to growth, risk and exchange rates.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "why does us dollar rise or fall",
+        "why",
+        "why is usd strengthening",
+        "why is the dollar getting stronger",
+        "why does the dollar weaken",
+        "what moves exchange rates",
+        "dollar strength",
+        "currency appreciation",
+        "us dollar exchange rate"
+      ],
+      "aliases": [
+        "why is usd strengthening",
+        "why is the dollar getting stronger",
+        "why does the dollar weaken",
+        "what moves exchange rates",
+        "dollar strength",
+        "currency appreciation",
+        "us dollar exchange rate"
+      ],
+      "priority": 72,
+      "topics": [
+        "markets-macro",
+        "rates-central-banks"
+      ],
+      "intents": [
+        "explain"
+      ]
+    },
+    {
+      "url": "/why-mortgage-rates-can-rise-after-rate-cuts.html",
+      "title": "Why Can Mortgage Rates Stay High After Interest Rate Cuts?",
+      "description": "See why central-bank interest-rate cuts do not guarantee lower fixed mortgage rates, and how long-term bond yields, inflation and lender spreads matter.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "why mortgage rates can rise after rate cuts",
+        "why",
+        "why mortgage rates do not follow fed cuts",
+        "mortgage rates not falling",
+        "why mortgage rates stay high",
+        "central bank rate cuts mortgage rates",
+        "bond yields and mortgage rates"
+      ],
+      "aliases": [
+        "why mortgage rates do not follow fed cuts",
+        "mortgage rates not falling",
+        "why mortgage rates stay high",
+        "central bank rate cuts mortgage rates",
+        "bond yields and mortgage rates"
+      ],
+      "priority": 72,
+      "topics": [
+        "home-mortgage",
+        "rates-central-banks",
+        "markets-macro"
+      ],
+      "intents": [
+        "explain"
+      ]
+    },
+    {
+      "url": "/why-oil-prices-rise-or-fall.html",
+      "title": "Why Do Oil Prices Rise or Fall?",
+      "description": "Learn what moves oil prices: global supply and demand, OPEC+ production, inventories, geopolitical risks and exchange rates—and why pump prices differ.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "why oil prices rise or fall",
+        "why",
+        "why oil prices change",
+        "what drives crude oil",
+        "oil prices up or down",
+        "why crude oil prices rise",
+        "global oil demand",
+        "supply disruptions oil prices"
+      ],
+      "aliases": [
+        "why oil prices change",
+        "what drives crude oil",
+        "oil prices up or down",
+        "why crude oil prices rise",
+        "global oil demand",
+        "supply disruptions oil prices"
+      ],
+      "priority": 72,
+      "topics": [
+        "markets-macro",
+        "inflation"
+      ],
+      "intents": [
+        "explain"
+      ]
+    },
+    {
       "url": "/why-us-debt-interest-costs-matter.html",
       "title": "US Debt Interest Costs: Why They Matter",
       "description": "Understand why federal interest expense depends on debt size, average rates, maturities, refinancing and new borrowing rather than one market rate.",
@@ -3545,197 +3836,6 @@
         "zero sum budget"
       ],
       "priority": 65
-    },
-    {
-      "url": "/emergency-fund-vs-paying-off-debt.html",
-      "title": "Emergency Fund vs Paying Off Debt: What Comes First?",
-      "description": "Compare emergency savings with debt repayment using cash-shock risk, interest cost, debt type, liquidity and a practical starter-buffer framework.",
-      "type": "guide",
-      "category": "Financial Planning",
-      "keywords": [
-        "emergency fund vs debt",
-        "pay debt or save",
-        "emergency savings",
-        "debt repayment priority",
-        "starter emergency fund",
-        "cash buffer",
-        "high interest debt"
-      ],
-      "aliases": [
-        "should i save or pay off debt first",
-        "emergency fund or debt first",
-        "pay debt vs build emergency fund",
-        "debt versus savings"
-      ],
-      "priority": 88,
-      "topics": [
-        "financial-planning",
-        "emergency-savings",
-        "debt"
-      ],
-      "intents": [
-        "compare",
-        "plan",
-        "start"
-      ]
-    },
-    {
-      "url": "/risk-tolerance-vs-risk-capacity.html",
-      "title": "Risk Tolerance vs Risk Capacity",
-      "description": "Separate how much investment risk you feel comfortable taking from how much loss your finances can absorb, then connect both to time horizon and goals.",
-      "type": "guide",
-      "category": "Investing",
-      "keywords": [
-        "risk tolerance",
-        "risk capacity",
-        "capacity for loss",
-        "investment risk profile",
-        "time horizon",
-        "ability to take risk",
-        "willingness to take risk"
-      ],
-      "aliases": [
-        "risk tolerance vs capacity",
-        "how much investment risk can i take",
-        "capacity for loss",
-        "investment risk appetite"
-      ],
-      "priority": 84,
-      "topics": [
-        "investing",
-        "financial-planning"
-      ],
-      "intents": [
-        "explain",
-        "plan"
-      ]
-    },
-    {
-      "url": "/portfolio-rebalancing-explained.html",
-      "title": "Portfolio Rebalancing Explained",
-      "description": "Learn why investment portfolios drift, how rebalancing restores a target allocation, and how calendar, threshold, contribution and tax considerations change the decision.",
-      "type": "guide",
-      "category": "Investing",
-      "keywords": [
-        "portfolio rebalancing",
-        "rebalance portfolio",
-        "asset allocation drift",
-        "calendar rebalancing",
-        "threshold rebalancing",
-        "portfolio maintenance"
-      ],
-      "aliases": [
-        "when should i rebalance",
-        "how to rebalance investments",
-        "rebalancing investments",
-        "portfolio drift"
-      ],
-      "priority": 83,
-      "topics": [
-        "investing"
-      ],
-      "intents": [
-        "explain",
-        "plan"
-      ]
-    },
-    {
-      "url": "/investment-fees-and-expense-ratios.html",
-      "title": "Investment Fees and Expense Ratios Explained",
-      "description": "Understand transaction fees, ongoing fund costs, expense ratios and advisory charges, and see how small annual costs can compound into a large long-term return gap.",
-      "type": "guide",
-      "category": "Investing",
-      "keywords": [
-        "investment fees",
-        "expense ratio",
-        "fund fees",
-        "ETF fees",
-        "mutual fund fees",
-        "advisory fees",
-        "platform fees",
-        "investment costs"
-      ],
-      "aliases": [
-        "what is expense ratio",
-        "how fees affect returns",
-        "investment charges",
-        "fund expense ratio"
-      ],
-      "priority": 85,
-      "topics": [
-        "investing"
-      ],
-      "intents": [
-        "explain",
-        "compare"
-      ]
-    },
-    {
-      "url": "/market-timing-vs-staying-invested.html",
-      "title": "Market Timing vs Staying Invested",
-      "description": "Understand the difference between changing a plan because your goals changed and trying to predict short-term market moves, including cash needs, volatility and regular investing.",
-      "type": "guide",
-      "category": "Investing",
-      "keywords": [
-        "market timing",
-        "stay invested",
-        "market fall",
-        "market volatility",
-        "time in market",
-        "dollar cost averaging",
-        "invest during market crash",
-        "selling in a downturn"
-      ],
-      "aliases": [
-        "should i sell when market falls",
-        "should i stop investing during market crash",
-        "timing the market",
-        "stay invested during volatility"
-      ],
-      "priority": 84,
-      "topics": [
-        "investing",
-        "recurring-investing"
-      ],
-      "intents": [
-        "explain",
-        "compare",
-        "timing"
-      ]
-    },
-    {
-      "url": "/home-buying-upfront-costs.html",
-      "title": "Home Buying Upfront Costs Beyond the Deposit",
-      "description": "Plan for a home purchase beyond the deposit by separating closing or registration costs, lender fees, inspections, moving, repairs, reserves and ongoing ownership costs.",
-      "type": "guide",
-      "category": "Home & Mortgage",
-      "keywords": [
-        "home buying costs",
-        "closing costs",
-        "stamp duty",
-        "registration fees",
-        "home deposit",
-        "down payment",
-        "mortgage fees",
-        "buying a house costs",
-        "cash to buy home"
-      ],
-      "aliases": [
-        "how much cash do i need to buy a home",
-        "costs beyond down payment",
-        "costs beyond deposit",
-        "home purchase fees"
-      ],
-      "priority": 86,
-      "topics": [
-        "home-mortgage",
-        "saving-goals"
-      ],
-      "intents": [
-        "plan",
-        "explain",
-        "afford"
-      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25",
+  "generated_at": "2026-12-02",
   "entries": [
     {
       "url": "/",
@@ -7588,6 +7588,182 @@
         {
           "id": "timing",
           "strength": 5
+        }
+      ]
+    },
+    {
+      "url": "/why-does-us-dollar-rise-or-fall.html",
+      "title": "Why Does the U.S. Dollar Rise or Fall?",
+      "description": "Understand why the U.S. dollar strengthens or weakens, from interest-rate expectations and global demand to growth, risk and exchange rates.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "currency appreciation",
+        "dollar strength",
+        "us dollar exchange rate",
+        "what moves exchange rates",
+        "why",
+        "why does the dollar weaken",
+        "why does us dollar rise or fall",
+        "why is the dollar getting stronger",
+        "why is usd strengthening"
+      ],
+      "aliases": [
+        "currency appreciation",
+        "dollar strength",
+        "us dollar exchange rate",
+        "what moves exchange rates",
+        "why does the dollar weaken",
+        "why is the dollar getting stronger",
+        "why is usd strengthening"
+      ],
+      "priority": 72,
+      "topics": [
+        "markets-macro",
+        "rates-central-banks"
+      ],
+      "intents": [
+        "explain"
+      ],
+      "semantic_topics": [
+        {
+          "id": "markets-macro",
+          "strength": 6
+        },
+        {
+          "id": "rates-central-banks",
+          "strength": 6
+        }
+      ],
+      "semantic_intents": [
+        {
+          "id": "explain",
+          "strength": 6
+        }
+      ]
+    },
+    {
+      "url": "/why-mortgage-rates-can-rise-after-rate-cuts.html",
+      "title": "Why Can Mortgage Rates Stay High After Interest Rate Cuts?",
+      "description": "See why central-bank interest-rate cuts do not guarantee lower fixed mortgage rates, and how long-term bond yields, inflation and lender spreads matter.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "bond yields and mortgage rates",
+        "central bank rate cuts mortgage rates",
+        "mortgage rates not falling",
+        "why",
+        "why mortgage rates can rise after rate cuts",
+        "why mortgage rates do not follow fed cuts",
+        "why mortgage rates stay high"
+      ],
+      "aliases": [
+        "bond yields and mortgage rates",
+        "central bank rate cuts mortgage rates",
+        "mortgage rates not falling",
+        "why mortgage rates do not follow fed cuts",
+        "why mortgage rates stay high"
+      ],
+      "priority": 72,
+      "topics": [
+        "home-mortgage",
+        "markets-macro",
+        "rates-central-banks"
+      ],
+      "intents": [
+        "explain"
+      ],
+      "semantic_topics": [
+        {
+          "id": "home-mortgage",
+          "strength": 6
+        },
+        {
+          "id": "markets-macro",
+          "strength": 6
+        },
+        {
+          "id": "rates-central-banks",
+          "strength": 6
+        },
+        {
+          "id": "bonds",
+          "strength": 5
+        },
+        {
+          "id": "inflation",
+          "strength": 1
+        }
+      ],
+      "semantic_intents": [
+        {
+          "id": "explain",
+          "strength": 6
+        },
+        {
+          "id": "calculate",
+          "strength": 1
+        },
+        {
+          "id": "timing",
+          "strength": 1
+        }
+      ]
+    },
+    {
+      "url": "/why-oil-prices-rise-or-fall.html",
+      "title": "Why Do Oil Prices Rise or Fall?",
+      "description": "Learn what moves oil prices: global supply and demand, OPEC+ production, inventories, geopolitical risks and exchange rates—and why pump prices differ.",
+      "type": "guide",
+      "category": "Markets & Macro",
+      "keywords": [
+        "global oil demand",
+        "oil prices up or down",
+        "supply disruptions oil prices",
+        "what drives crude oil",
+        "why",
+        "why crude oil prices rise",
+        "why oil prices change",
+        "why oil prices rise or fall"
+      ],
+      "aliases": [
+        "global oil demand",
+        "oil prices up or down",
+        "supply disruptions oil prices",
+        "what drives crude oil",
+        "why crude oil prices rise",
+        "why oil prices change"
+      ],
+      "priority": 72,
+      "topics": [
+        "inflation",
+        "markets-macro"
+      ],
+      "intents": [
+        "explain"
+      ],
+      "semantic_topics": [
+        {
+          "id": "inflation",
+          "strength": 6
+        },
+        {
+          "id": "markets-macro",
+          "strength": 6
+        },
+        {
+          "id": "investing",
+          "strength": 1
+        }
+      ],
+      "semantic_intents": [
+        {
+          "id": "explain",
+          "strength": 6
+        },
+        {
+          "id": "calculate",
+          "strength": 1
         }
       ]
     },
