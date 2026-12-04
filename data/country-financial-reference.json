@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-26",
-  "reviewedAt": "2026-11-26",
+  "version": "2026-12-04",
+  "reviewedAt": "2026-12-04",
   "scope": "Verified official monetary-policy reference points for selected Carrowmont markets. Country profiles may share a monetary-policy jurisdiction (for example France and Italy use the ECB/Euro Area reference). These references never replace user-entered calculator assumptions or lender/product-specific rates.",
   "markets": {
     "IN": {
@@ -9,9 +9,9 @@
       "centralBank": "Reserve Bank of India",
       "policyRate": {
         "label": "Policy repo rate",
-        "display": "5.50%",
-        "valuePct": 5.5,
-        "asOf": "2026-11-16",
+        "display": "6.00%",
+        "valuePct": 6,
+        "asOf": "2026-12-04",
         "sourceTitle": "Reserve Bank of India - Current Rates",
         "sourceUrl": "https://www.rbi.org.in/"
       },
