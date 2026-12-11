@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "dataset": "Debt to the Penny",
-  "asOfDate": "2026-11-25",
-  "debtHeldByPublic": 32954740552044.49,
-  "totalPublicDebtOutstanding": 40770711005867.6,
+  "asOfDate": "2026-12-03",
+  "debtHeldByPublic": 33066277323014.21,
+  "totalPublicDebtOutstanding": 40809295870885.48,
   "sourceName": "U.S. Treasury FiscalData — Debt to the Penny",
   "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
   "apiUrl": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=1",
-  "retrievedAt": "2026-11-30T19:26:21.791Z"
+  "retrievedAt": "2026-12-07T19:51:18.105Z"
 }
