@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-04",
-  "reviewedAt": "2026-12-04",
+  "version": "2026-12-12",
+  "reviewedAt": "2026-12-12",
   "scope": "Verified official monetary-policy reference points for selected Carrowmont markets. Country profiles may share a monetary-policy jurisdiction (for example France and Italy use the ECB/Euro Area reference). These references never replace user-entered calculator assumptions or lender/product-specific rates.",
   "markets": {
     "IN": {
@@ -33,10 +33,10 @@
       "centralBank": "Federal Reserve",
       "policyRate": {
         "label": "Federal funds target range",
-        "display": "3.75%-4.00%",
-        "rangeMinPct": 3.75,
-        "rangeMaxPct": 4,
-        "asOf": "2026-10-29",
+        "display": "4.00%-4.25%",
+        "rangeMinPct": 4,
+        "rangeMaxPct": 4.25,
+        "asOf": "2026-12-10",
         "sourceTitle": "Federal Reserve - Economy at a Glance: Policy Rate",
         "sourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
       },
@@ -75,9 +75,9 @@
       "centralBank": "Bank of Canada",
       "policyRate": {
         "label": "Target for the overnight rate",
-        "display": "2.50%",
-        "valuePct": 2.5,
-        "asOf": "2026-10-28",
+        "display": "2.75%",
+        "valuePct": 2.75,
+        "asOf": "2026-12-10",
         "sourceTitle": "Bank of Canada - Policy interest rate",
         "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
       },
