@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-12",
-  "reviewedAt": "2026-12-12",
+  "version": "2026-12-15",
+  "reviewedAt": "2026-12-15",
   "scope": "Verified official monetary-policy reference points for selected Carrowmont markets. Country profiles may share a monetary-policy jurisdiction (for example France and Italy use the ECB/Euro Area reference). These references never replace user-entered calculator assumptions or lender/product-specific rates.",
   "markets": {
     "IN": {
@@ -75,9 +75,9 @@
       "centralBank": "Bank of Canada",
       "policyRate": {
         "label": "Target for the overnight rate",
-        "display": "2.75%",
-        "valuePct": 2.75,
-        "asOf": "2026-12-10",
+        "display": "2.50%",
+        "valuePct": 2.5,
+        "asOf": "2026-12-14",
         "sourceTitle": "Bank of Canada - Policy interest rate",
         "sourceUrl": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
       },
