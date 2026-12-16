@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "gold-macro-stress-v1.0",
-  "snapshotDate": "2026-12-07",
-  "generatedAt": "2026-12-08T03:41:36.625Z",
+  "snapshotDate": "2026-12-15",
+  "generatedAt": "2026-12-16T07:27:49.764Z",
   "status": "validated-reference-snapshot",
   "drivers": {
     "realYields": {
-      "value": 2.906,
+      "value": 2.79,
       "unit": "% 10Y real yield, 5-business-day average",
-      "asOf": "2026-12-07",
+      "asOf": "2026-12-15",
       "source": "U.S. Department of the Treasury — Daily Treasury Par Real Yield Curve Rates",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve",
-      "fiveYearPercentile": 99.5,
-      "trend13WeekPp": 0.47,
+      "fiveYearPercentile": 97.3,
+      "trend13WeekPp": 0.224,
       "referenceScore": -2
     },
     "dollar": {
-      "value": 124.4505,
+      "value": 124.8481,
       "unit": "Broad Dollar Index, 5-business-day average",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-11",
       "source": "Federal Reserve H.10 — Nominal Broad U.S. Dollar Index",
       "sourceUrl": "https://www.federalreserve.gov/releases/h10/summary/",
-      "fiveYearPercentile": 87.3,
-      "trend13WeekPct": 5.12,
+      "fiveYearPercentile": 88.3,
+      "trend13WeekPct": 5.77,
       "referenceScore": -2
     },
     "inflation": {
-      "value": 3.74,
+      "value": 3.68,
       "unit": "% YoY CPI-U All Items",
-      "asOf": "2026-09",
+      "asOf": "2026-11",
       "source": "U.S. Bureau of Labor Statistics — CPI-U",
       "sourceUrl": "https://www.bls.gov/news.release/cpi.toc.htm",
-      "fiveYearPercentile": 60,
-      "trend3MonthPp": 0.21,
-      "referenceScore": 1
+      "fiveYearPercentile": 58.3,
+      "trend3MonthPp": 0.28,
+      "referenceScore": 0
     },
     "centralBankDemand": {
       "trailingFourQuarterTonnes": 796.1,
@@ -64,17 +64,17 @@
       "rationale": "The reviewed CBO baseline shows debt held by the public and net interest at historically elevated levels with a rising longer-run path; this is classified as very elevated fiscal stress, not as a default prediction."
     },
     "stress": {
-      "gprFourWeekAverage": 139.03,
+      "gprFourWeekAverage": 132.27,
       "gprUnit": "index, approximately 4-week/30-day average",
-      "gprPercentile": 54.9,
-      "gprAsOf": "2026-12-07",
+      "gprPercentile": 44.1,
+      "gprAsOf": "2026-12-14",
       "gprSource": "Caldara-Iacoviello Geopolitical Risk Index — Recent Daily GPR",
       "gprSourceUrl": "https://www.matteoiacoviello.com/gpr.htm",
       "gprPreliminary": true,
-      "ofrFourWeekAverage": -1.447,
+      "ofrFourWeekAverage": -1.401,
       "ofrUnit": "OFR FSI, approximately 4-week average",
-      "ofrPercentile": 49.1,
-      "ofrAsOf": "2026-12-03",
+      "ofrPercentile": 51.2,
+      "ofrAsOf": "2026-12-11",
       "ofrSource": "Office of Financial Research — Financial Stress Index",
       "ofrSourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
       "referenceScore": 0
